@@ -26,7 +26,7 @@
           "!LICENSE"
         ],
         "terminal.integrated.defaultProfile.linux": "zsh",
-        "editor.inlineSuggest.enabled": true,
+        "editor.inlineSuggest.enabled": false,
         "editor.copyWithSyntaxHighlighting": false,
         "editor.wordWrap": "on",
         "editor.linkedEditing": true,
